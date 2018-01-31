@@ -8,8 +8,8 @@ Each player places 1 cube in the two corners of their choice on their resource b
 
 # **Turn Order**
 * [[Ready step|Ready-Step]]
-* [[Resource step|Resource-Step]]
 * [[Draw step|Draw-Step]] (First player skips on their first turn)
+* [[Resource step|Resource-Step]]
 * [[Upkeep step|Upkeep-Step]]
 * [[Main step|Main-Step]]
   * [[Combat step|Combat-Step]]
