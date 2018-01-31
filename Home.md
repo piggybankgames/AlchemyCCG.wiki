@@ -7,7 +7,7 @@ In alchemy there are 3 path to victory. You can deal 30 damage to your opponent,
 Each player places 1 cube in the two corners of their choice on their resource board. Each player then shuffles/randomizes their deck and draws a hand of 3 cards. Player can then resolve their mulligan which entails them discarding any number of cards from their hand and drawing back up to 3 cards. After this play commences with the starting player.
 
 # **Turn Order**
-* Draw step (First player skips on their first turn)
+* [[Draw step|Draw-Step]] (First player skips on their first turn)
 * Resource step
 * Upkeep step
 * Main step
